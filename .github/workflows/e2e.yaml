@@ -36,9 +36,9 @@ jobs:
 
     steps:
     - uses: actions/checkout@v2
-    - uses: actions/setup-go@v2
+    - uses: actions/setup-go@v7
       with:
-        go-version: 1.17.x
+        go-version: 'stable'
 
     - run: |
         go run ./cmd/
